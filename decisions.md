@@ -14,6 +14,12 @@
 
 ---
 
+## 2026-12-05 Claude のモデル運用: Lead を Fable 5.2 にする
+
+- 決めたこと: Lead を Fable 5.1 から Fable 5.2 に上げる。サブは Opus 5.5 のまま
+- 却下した案: Fable 5.1 のまま据え置く
+- 理由: Fable 5.2 が出たため。Lead に Fable を置く理由（長い文脈での資料間の突合）は変わらない
+
 ## 2026-12-02 HelloAI は SG 本社（HelloAI SG、HGSG / AWSMSG 50:50）の下に置く。10-31 の「SG ヘッドは挟まない」を変える
 
 - 決めたこと: HelloAI JP は aisaac 100% で始めて赤字を通算で当て、価値が付く前に aisaac から HelloAI SG へ時価で移す（HGSG / AWSMSG 直下にはしない）。HelloAI SG でアジア各国を統括する。取締役会は SG で開き、播口・田中は SG に行って出席し、議事録も SG で作る。UK・US からは重要な決定をしない。SG 居住の取締役を置く。米国 VC から調達するなら、その直前にデラウェアへ組み替える

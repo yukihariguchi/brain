@@ -93,7 +93,7 @@ brain = Claude が読むための前提集。事実と骨格だけ置く。
 
 ### モデル運用
 
-Lead は Fable 5.1、サブは Opus 5.5（2026-10-23 決定。同日の「Lead も Opus」は撤回。文脈の突合を担う Lead は Fable、切り離せる作業はコストの安い Opus）。
+Lead は Fable 5.2、サブは Opus 5.5（2026-12-05 に Lead を Fable 5.1 から 5.2 へ。2026-10-23 決定。同日の「Lead も Opus」は撤回。文脈の突合を担う Lead は Fable、切り離せる作業はコストの安い Opus）。
 
 - 文脈から切り離せる作業（調査・集計・文面・要約・実装修正）は general-purpose / Explore に投げる。Agent 呼び出し時は model=opus を明示する
 - 文脈の突合が要る作業（資料間の矛盾拾い・前提の確認）は Lead が続ける。ブリーフを書くコストのほうが高い
